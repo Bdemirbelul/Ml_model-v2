@@ -81,5 +81,6 @@ Bu çalışma, basit bir makine öğrenmesi denemesinden ziyade, sağlık verisi
 
 
 ## Oluşturulan bazı görseller 
-<im<img width="1152" height="864" alt="07_recovery_true_vs_pred" src="https://github.com/user-attachments/assets/fdcb75ed-37cd-4bab-a0bc-6a0cd1db8a76" />
-g width="1152" height="864" alt="08_recovery_zone_confusion_matrix" src="https://github.com/user-attachments/assets/07c5ccca-cf5c-4ab6-951c-70697e44850f" />
+<img width="1152" height="864" alt="07_recovery_true_vs_pred" src="https://github.com/user-attachments/assets/fdcb75ed-37cd-4bab-a0bc-6a0cd1db8a76" />
+<img width="1152" height="864" alt="08_recovery_zone_confusion_matrix" src="https://github.com/user-attachments/assets/07c5ccca-cf5c-4ab6-951c-70697e44850f" />
+
